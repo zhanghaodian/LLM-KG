@@ -1,0 +1,5 @@
+{
+    "1": "Taylor Lautner's movies and TV shows include film IDs: ['m.012zk7ct', 'm.0131gszv', 'm.04z4zmg', 'm.05tflhw', 'm.06z_2jg', 'm.075wxc2', 'm.0772zp4', 'm.0b68zn5', 'm.0djz10s', 'm.0gvd5lx', 'm.0gwrkz0', 'm.0gwrkzm', 'm.0gx8qdk', 'm.0h7fzt3', 'm.0jw95q', 'm.0k490j', 'm.0ngj__g', 'm.0ngk01h', 'm.0wc86jj']; guest role TV IDs: ['m.08nfhpl', 'm.08nfhpz', 'm.08nfhq8', 'm.08nfhqh', 'm.08nfhr1', 'm.08nfhrf', 'm.0bmln_4', 'm.0bmq70h', 'm.0g01pvl', 'm.0ghmc0c', 'm.0ghn9tg']; starring role TV IDs: ['m.04tz40k', 'm.0gwrl_1', 'm.0gwrlx_', 'm.0gwrlyc', 'm.0gwrlyk', 'm.0gwrlyy', 'm.0gwrlzp'].",
+    "2": "Run times for specific movies and TV shows are not provided in the knowledge triplets; further retrieval is needed for most titles. However, run times for some TV shows are known: The Bernie Mac Show (22-30 minutes), My Wife and Kids (23-30 minutes), My Own Worst Enemy (40-60 minutes), What's New, Scooby-Doo? (20-22-30 minutes), Summerland (42-60 minutes), Love, Inc. (22-30 minutes), Duck Dodgers (22-30 minutes).",
+    "3": "Comparison of run times cannot be performed without complete run time data for all movies and TV shows."
+}

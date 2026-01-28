@@ -1,0 +1,5 @@
+{
+  "1": "France was involved in the following wars: Franco-Prussian War, Hundred Years' War, Quasi-War, Second Battle of the Aisne, Battle of Bailén, War in Afghanistan, and Battle of Dien Bien Phu.",
+  "2": "Force size information is available for some wars: Quasi-War (force size not specified in triplets), Second Battle of the Aisne (force size not specified), Battle of Bailén (force size 14000), War in Afghanistan (force size 3160), Battle of Dien Bien Phu (force size 16544). Franco-Prussian War and Hundred Years' War force sizes are not provided in the triplets.",
+  "3": "Wars involving France with a force size greater than 14000 based on available data: Battle of Dien Bien Phu (force size 16544). Battle of Bailén has a force size of exactly 14000, which does not meet the 'greater than' criterion."
+}

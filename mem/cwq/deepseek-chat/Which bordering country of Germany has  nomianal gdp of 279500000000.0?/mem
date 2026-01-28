@@ -1,0 +1,6 @@
+{
+    "1": "Germany borders Austria, Belgium, Czech Republic, Denmark, France, Luxembourg, Netherlands, Poland, Switzerland, and possibly others (based on IDs).",
+    "2": "Nominal GDP values for each bordering country are not fully provided in the knowledge triplets; further retrieval is needed.",
+    "3": "The knowledge triplets include 'Czech Republic location.statistical_region.gdp_nominal' with multiple IDs, but specific GDP figures are not given.",
+    "4": "Cannot determine which bordering country has a nominal GDP of 279500000000.0 without explicit GDP data."
+}

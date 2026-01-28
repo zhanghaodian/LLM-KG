@@ -1,0 +1,7 @@
+{
+  "1": "Turkey's trade partners are entities with IDs 'm.04dsrjs' and 'm.04fhpk4', but their identities are unknown.",
+  "2": "Greece exports to Albania (ID 'm.04dsrhr'), and Albania exports to entities with IDs 'm.04dsrjy' and 'm.04dsrk7'.",
+  "3": "Entity 'm.04dsrjy' imports from and exports to Germany.",
+  "4": "Entity 'm.04dsrk7' imports from and exports to Italy.",
+  "5": "It is not yet known if any of Turkey's trade partners (m.04dsrjs or m.04fhpk4) match Albania (m.04dsrhr) or the entities Albania exports to (m.04dsrjy, m.04dsrk7)."
+}

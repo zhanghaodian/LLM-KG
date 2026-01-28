@@ -1,0 +1,5 @@
+{
+    "1": "Movies with netflix_id under 70007652 are not directly listed, but from the triplets, 'Murder Was the Case' has netflix_id 70007652, which is not under 70007652 (it is equal). Other movies with netflix_id values are: Poetic Justice (863004), Gridlock'd (1150703), Above the Rim (60026187), Juice (60004081), Nothing but Trouble (813749), Gang Related (60021610), Bullet (60026185). All these netflix_id values are under 70007652.",
+    "2": "Tupac Shakur has been in films with IDs: 'm.02vb3h0' (Poetic Justice), 'm.02vcpnk' (Bullet), 'm.02vcykh' (Nothing but Trouble), 'm.0j_81z' (Juice), 'm.0js_kj' (Above the Rim), 'm.0jyn86' (Gang Related), 'm.0jz0c4' (Gridlock'd), 'm.0pcn9p9' (Murder Was the Case).",
+    "3": "Filtering movies with netflix_id under 70007652 featuring Tupac: Poetic Justice (netflix_id 863004), Gridlock'd (1150703), Above the Rim (60026187), Juice (60004081), Nothing but Trouble (813749), Gang Related (60021610), Bullet (60026185) all have netflix_id under 70007652 and feature Tupac. Murder Was the Case has netflix_id 70007652, which is not under (it is equal), so it is excluded."
+}

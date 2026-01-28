@@ -1,0 +1,4 @@
+{
+    "1": "TV show episodes that are 30 minutes long include 'Sister, Sister' based on the knowledge triplet 'Sister, Sister tv.tv_program.episode_running_time [\"30\"]'.",
+    "2": "Tamera Mowry is featured in the episode 'Dolly Parton, Tamera Mowry' as indicated by the triplet 'Dolly Parton, Tamera Mowry tv.tv_series_episode.guest_stars [\"m.0g0hd_6\"]', but the running time for this specific episode is not provided in the knowledge triplets."
+}

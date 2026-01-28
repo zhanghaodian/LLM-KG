@@ -1,0 +1,5 @@
+{
+    "1": "Kim Richards is in the following movies: 'Nanny and the Professor', 'Devil Dog: The Hound of Hell', 'No Deposit, No Return', 'Tuff Turf', 'Meatballs Part II', 'Escape to Witch Mountain', 'Black Snake Moan', 'Race to Witch Mountain', 'The Car', 'Raid on Entebbe', 'Return from Witch Mountain', 'The Whiz Kid and the Mystery at Riverton'.",
+    "2": "Netflix_id for each movie where available: 'Devil Dog: The Hound of Hell' (70037542), 'Tuff Turf' (70000219), 'Escape to Witch Mountain' (60029411), 'Race to Witch Mountain' (70105369), 'Return from Witch Mountain' (60029415), 'The Car' (70094796), 'No Deposit, No Return' (60037879), 'Raid on Entebbe' (70031526), 'Black Snake Moan' (70053833). Netflix_id not provided for 'Nanny and the Professor', 'Meatballs Part II', 'The Whiz Kid and the Mystery at Riverton'.",
+    "3": "Among movies with known Netflix_id, the smallest Netflix_id is 60029411 for 'Escape to Witch Mountain'."
+}

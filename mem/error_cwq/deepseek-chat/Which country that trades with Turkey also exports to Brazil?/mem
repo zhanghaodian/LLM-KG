@@ -1,0 +1,5 @@
+{
+  "1": "Countries that trade with Turkey are represented by IDs 'm.04dsrjs' and 'm.04fhpk4', but their names are unknown.",
+  "2": "Countries that export to Brazil are the United States of America (ID 'm.0493748') and Algeria (ID 'm.04fhpg3').",
+  "3": "To find which country trades with Turkey and also exports to Brazil, the IDs 'm.04dsrjs' and 'm.04fhpk4' must be matched with 'm.0493748' and 'm.04fhpg3'. However, no match is currently known because the names for 'm.04dsrjs' and 'm.04fhpk4' are not provided in the knowledge triplets."
+}

@@ -1,0 +1,5 @@
+{
+  "1": "Attractions in Vienna, Austria include Schönbrunn Palace, Minoritenkirche, St. Stephen's Cathedral, Vienna State Opera, Liechtenstein Museum, Schloss Hof, mumok, Imperial Crypt, Belvedere, Kunsthistorisches Museum, Karlskirche, Albertina, Naturhistorisches Museum, Hofburg Palace, Jesuit Church, Schottenkirche, Museum of Military History, Vienna International Centre, Sigmund Freud Museum, Vienna Observatory, Augustinian Church, Capuchin Church, Prater, Millennium Tower, St. Peter's Church, Leopold Museum, Haus der Musik, Rathaus, and Ernst-Happel-Stadion.",
+  "2": "The capacity of Vienna State Opera is 2100. The capacity of Hofburg Palace is 4900. The capacity of Ernst-Happel-Stadion is 55665. Capacities for other attractions are not provided in the knowledge triplets.",
+  "3": "Based on available data, attractions in Vienna with a capacity of less than 4900 include Vienna State Opera (2100). Hofburg Palace has a capacity of exactly 4900, which does not meet the 'less than 4900' criterion. Ernst-Happel-Stadion exceeds 4900."
+}

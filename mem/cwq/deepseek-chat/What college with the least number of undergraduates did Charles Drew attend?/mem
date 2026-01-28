@@ -1,0 +1,5 @@
+{
+    "1": "Charles Drew attended Amherst College, McGill University Faculty of Medicine, McGill University, Howard University College of Medicine, and Howard University.",
+    "2": "The number of undergraduates at Amherst College is 1648, 1750, 1794, and 1785 (from IDs m.04zkq4w, m.0h78515, m.0k7g3ks, m.0zsvxkb). The number of undergraduates at McGill University is 25267 and 26349 (from IDs m.0h8h67k, m.0znvy51). The number of undergraduates at Howard University is not provided in the knowledge triplets.",
+    "3": "The college with the least number of undergraduates cannot be determined without specific undergraduate enrollment numbers for Howard University, but among Amherst College and McGill University, Amherst College has the least number of undergraduates (lowest value 1648)."
+}

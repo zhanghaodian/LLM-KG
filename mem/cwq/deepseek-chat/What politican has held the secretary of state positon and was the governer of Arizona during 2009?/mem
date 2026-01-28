@@ -1,0 +1,5 @@
+{
+    "1": "Jan Brewer served as Secretary of State (based on knowledge triplets: m.010f0rgh government.government_position_held.basic_title ['Secretary of state'], m.010f0rgh government.government_position_held.office_holder ['Jan Brewer']).",
+    "2": "Jan Brewer was Governor of Arizona in 2009 (based on knowledge triplets: m.0hz834l government.government_position_held.basic_title ['Governor'], m.0hz834l government.government_position_held.from ['2009-01-21'], m.0hz834l government.government_position_held.office_holder ['Jan Brewer']).",
+    "3": "The intersection of these sets is Jan Brewer, who held both the Secretary of State position and was Governor of Arizona in 2009."
+}

@@ -1,0 +1,4 @@
+{
+  "1": "Ron Howard's movies with known netflix_id from knowledge triplets: Apollo 13 (262866), Willow (60011580), Splash (60030172), EDtv (20159955), Night Shift (805246), Backdraft (269715), Frost/Nixon (70099617), Grand Theft Auto (556327), Far and Away (492899), Cocoon (60010242), Ransom (891456), Parenthood (842383), The Missing (60031276), Cinderella Man (70021639), The Da Vinci Code (70035186), The Paper (840939), Gung Ho (60023500), A Beautiful Mind (60021793), The Dilemma (70151294), Dr. Seuss' How the Grinch Stole Christmas (60000901), Angels & Demons (70103523, 70126999).",
+  "2": "Movies with netflix_id greater than 60002655: Willow (60011580), Splash (60030172), Cocoon (60010242), The Missing (60031276), Cinderella Man (70021639), Frost/Nixon (70099617), The Da Vinci Code (70035186), A Beautiful Mind (60021793), The Dilemma (70151294), Dr. Seuss' How the Grinch Stole Christmas (60000901), Angels & Demons (70103523, 70126999), Gung Ho (60023500)."
+}

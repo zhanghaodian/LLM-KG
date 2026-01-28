@@ -1,0 +1,5 @@
+{
+    "1": "Charlie Hunnam's works include films: Crimson Peak, Children of Men, Pacific Rim, Green Street; and starring roles in series: Queer as Folk, Undeclared, Sons of Anarchy, My Wonderful Life (UK), Microsoap, Byker Grove.",
+    "2": "Among these works, only 'Queer as Folk' and 'Green Street' have known netflix_id values: 60030353 and 70038792 respectively. 'Children of Men' has netflix_id 70044903. 'Crimson Peak' and 'Pacific Rim' lack netflix_id in the provided triplets.",
+    "3": "Filtering works with netflix_id greater than 60031289: 'Green Street' (70038792) and 'Children of Men' (70044903) meet the condition. 'Queer as Folk' (60030353) does not."
+}

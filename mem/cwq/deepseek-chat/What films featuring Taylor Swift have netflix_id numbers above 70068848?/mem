@@ -1,0 +1,5 @@
+{
+    "1": "Taylor Swift appears in films: 'Glen Campbell: I'll Be Me', 'Dick Clark's Primetime New Year's Rockin' Eve 2013', 'Jonas Brothers: The Concert Experience', 'Campfire Stories;Comes Around Gos Around'.",
+    "2": "Netflix IDs retrieved: 'Jonas Brothers: The Concert Experience' has netflix_id 70111468. Netflix IDs for other films are not provided in the knowledge triplets.",
+    "3": "Filtering films with netflix_id above 70068848: 'Jonas Brothers: The Concert Experience' (netflix_id 70111468) meets the criteria. Other films cannot be filtered due to missing netflix_id data."
+}

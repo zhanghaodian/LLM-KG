@@ -1,0 +1,5 @@
+{
+    "1": "Countries in Oceania include: Australia, New Zealand, Fiji, Papua New Guinea, Solomon Islands, Vanuatu, Samoa, Kiribati, Tonga, Micronesia, Marshall Islands, Palau, Nauru, Tuvalu, Cook Islands, Niue, Tokelau, French Polynesia, New Caledonia, Guam, Northern Mariana Islands, American Samoa, Wallis and Futuna, Norfolk Island, Pitcairn Islands.",
+    "2": "Emissions per capita data for each country is not provided in the knowledge triplets, except for Federated States of Micronesia and Marshall Islands which have co2_emissions_per_capita identifiers but no specific numerical values.",
+    "3": "Countries with emissions per capita equal to 0.091351 metric tons cannot be identified due to missing numerical data."
+}

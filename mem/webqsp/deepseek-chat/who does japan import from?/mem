@@ -1,0 +1,10 @@
+{
+    "1": "Japan imports from Sudan (based on both location.imports_and_exports.imported_from and location.statistical_region.places_imported_from).",
+    "2": "Japan imports from the United States of America (based on both location.imports_and_exports.imported_from and location.statistical_region.places_imported_from).",
+    "3": "Japan imports from Tanzania (based on location.imports_and_exports.imported_from).",
+    "4": "Japan imports from Tuvalu (based on location.statistical_region.places_imported_from).",
+    "5": "Japan imports from Kiribati (based on both location.imports_and_exports.imported_from and location.statistical_region.places_imported_from).",
+    "6": "Japan imports from Dubai (based on location.statistical_region.places_imported_from).",
+    "7": "Japan imports from Canada (based on both location.imports_and_exports.imported_from and location.statistical_region.places_imported_from).",
+    "8": "Japan imports from New Zealand (based on location.imports_and_exports.imported_from)."
+}

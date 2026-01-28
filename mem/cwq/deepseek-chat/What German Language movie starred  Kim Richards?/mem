@@ -1,0 +1,8 @@
+{
+  "1": "German language movies include 'Der schwarze Schwan' and others with IDs: m.012g9sgz, m.012m7wy5, m.012n83nw, m.012qwm1x.",
+  "2": "Kim Richards starred in films with IDs: m.0131hj6c, m.02vblh0, m.03jrr4j, m.03kzv77, m.03lbqgb, m.04ls5jd, m.0bh5pzy, m.0cs4vlm, m.0gm2jw7, m.0h2y41y, m.0k2gtt, m.0wc5ch3.",
+  "3": "The film 'Der schwarze Schwan' does not star Kim Richards based on actor ID mismatch.",
+  "4": "The film ID m.012g9sgz corresponds to a film performance with film ID m.012g9sss, which is not among Kim Richards' film IDs.",
+  "5": "The film ID m.012qwm1x corresponds to film performances with film IDs: m.012qy9mp, m.012qy9pd, m.012qy9vv, m.012qycvv, m.012qyd2w, m.012qydgw, none of which match Kim Richards' film IDs.",
+  "6": "From knowledge triplets, film performances m.012qy9vv and m.012qydgw have actors m.012qy9vx and m.012qydgy respectively, which do not match Kim Richards' IDs."
+}

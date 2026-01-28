@@ -1,0 +1,5 @@
+{
+    "1": "Germany borders the following countries: Austria, Belgium, Czech Republic, Denmark, France, Luxembourg, Netherlands, Poland, Switzerland, Liechtenstein, and possibly others based on the adjoin_s IDs.",
+    "2": "Calling codes for bordering countries: Austria (43), Belgium (32), Czech Republic (420), Denmark (45), France (33), Luxembourg (352), Netherlands (31), Poland (48), Switzerland (41), Liechtenstein (423).",
+    "3": "The bordering country with the smallest calling code is Austria with calling code 31 (Netherlands) or 32 (Belgium) depending on numeric order; however, 31 is smaller than 32, so Netherlands has the smallest calling code among bordering countries."
+}

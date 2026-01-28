@@ -1,0 +1,5 @@
+{
+    "1": "Attractions or venues in Vienna, Austria include: Minoritenkirche, Vienna State Opera, Jesuit Church, Vienna, Capuchin Church, Vienna, St. Peter's Church, Liechtenstein Museum, Technisches Museum Wien, Kunsthistorisches Museum, Naturhistorisches Museum, Stadtpark, Vienna, Prater, Ernst-Happel-Stadion, Wiener Musikverein, Burgtheater, Konzerthaus, Vienna, Vienna Volksoper, Volkstheater, Vienna.",
+    "2": "Capacity information for identified venues from knowledge triplets: Wiener Musikverein capacity is 2854, Vienna State Opera capacity is 2100, Ernst-Happel-Stadion capacity is 55665, Vienna Volksoper capacity is 1261. Other venues listed do not have capacity data in the provided triplets.",
+    "3": "Comparison of capacities from available data shows the smallest known venue capacity is Vienna Volksoper with 1261, but this is based only on venues with provided capacity data; other venues may have smaller capacities if data were available."
+}

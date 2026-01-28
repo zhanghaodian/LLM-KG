@@ -1,0 +1,5 @@
+{
+    "1": "Films featuring Taylor Swift include: 'Glen Campbell: I'll Be Me', 'Valentine's Day', 'The Lorax', 'Dick Clark's Primetime New Year's Rockin' Eve 2013', 'Jonas Brothers: The Concert Experience', 'The Giver', 'Campfire Stories;Comes Around Gos Around', 'Hannah Montana: The Movie', 'Jonas Brothers: The Concert Experience'.",
+    "2": "Netflix IDs for films featuring Taylor Swift from knowledge triplets: 'Hannah Montana: The Movie' has netflix_id ['70068848', '70109430'], 'Valentine's Day' has netflix_id ['70124804'], 'The Lorax' has netflix_id ['70208102'], 'Jonas Brothers: The Concert Experience' has netflix_id ['70111468']. Netflix IDs for other films are not provided.",
+    "3": "Filtering films with netflix_id above 70068848: 'Valentine's Day' (70124804 > 70068848), 'The Lorax' (70208102 > 70068848), 'Jonas Brothers: The Concert Experience' (70111468 > 70068848). 'Hannah Montana: The Movie' has one netflix_id 70109430 > 70068848, but also 70068848 which is not above. Only films with at least one netflix_id above 70068848 are included."
+}

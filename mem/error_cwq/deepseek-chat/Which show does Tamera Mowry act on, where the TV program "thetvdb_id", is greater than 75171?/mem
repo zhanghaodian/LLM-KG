@@ -1,0 +1,5 @@
+{
+    "1": "Tamera Mowry acts on TV shows including 'Sister, Sister', 'Detention', 'Roommates', 'The Adventures of Hyperman', 'The Look for Less', and 'Strong Medicine'.",
+    "2": "Thetvdb_id values for these shows are: 'Sister, Sister' (70605), 'Detention' (75171), 'The Adventures of Hyperman' (75170), 'The Look for Less' (73651), 'Roommates' (86241), 'Strong Medicine' (77981).",
+    "3": "Filtering shows where thetvdb_id > 75171 yields: 'Roommates' (86241) and 'Strong Medicine' (77981)."
+}

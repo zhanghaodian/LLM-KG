@@ -1,0 +1,5 @@
+{
+  "1": "Charlie Hunnam has been in the following movies: Crimson Peak, Whatever Happened to Harold Smith?, Abandon, Nicholas Nickleby, Children of Men, Deadfall, The Ledge, Pacific Rim, Frankie Go Boom, Cold Mountain, Green Street.",
+  "2": "The netflix_id for each movie from the knowledge triplets are: Cold Mountain (60031289), Nicholas Nickleby (60025060), Green Street (70038792), Abandon (60023647), Children of Men (70044903), The Ledge (70167115). Netflix IDs for Crimson Peak, Whatever Happened to Harold Smith?, Deadfall, Pacific Rim, and Frankie Go Boom are not provided in the triplets.",
+  "3": "Among the movies with known netflix_id values, the smallest netflix_id is 60023647 for the movie 'Abandon'."
+}

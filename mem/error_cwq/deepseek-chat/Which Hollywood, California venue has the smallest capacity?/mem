@@ -1,0 +1,5 @@
+{
+  "1": "Hollywood, California venues include Pantages Theatre, ArcLight Hollywood, Hollywood Palladium, TCL Chinese Theatre, Hotel Café, Laugh Factory, John Anson Ford Amphitheatre, ACME Comedy Theatre, Catalina Bar & Grill, Ricardo Montalban Theatre, Playhouse Hollywood, The Complex, Raleigh Studios Hollywood, Boardner's by La Belle, Madame Tussauds Hollywood, Write Act Repertory Company, Factory & Ultra Suede, Bardot, The Colony, and Ocean Palms Phase I.",
+  "2": "Capacity data from knowledge triplets: Pantages Theatre capacity is 2703, TCL Chinese Theatre capacity is 1152. Capacities for other listed venues are not provided in the knowledge triplets; further retrieval is needed.",
+  "3": "Comparison of capacities cannot be fully performed due to missing data; among known capacities, TCL Chinese Theatre (1152) is smaller than Pantages Theatre (2703), but the smallest overall capacity among all venues cannot be determined from the given information."
+}

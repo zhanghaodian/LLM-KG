@@ -1,0 +1,5 @@
+{
+    "1": "Movies with a netflix_id greater than 70099113 from the knowledge triplets are: 'The Twilight Saga: New Moon' (70113010), 'Valentine's Day' (70124804), 'Eclipse' (70115878), 'The Twilight Saga: Breaking Dawn - Part 1' (70202142), 'Abduction' (70183164).",
+    "2": "Taylor Lautner's film IDs include: 'm.012zk7ct', 'm.0131gszv', 'm.04z4zmg', 'm.05tflhw', 'm.06z_2jg', 'm.075wxc2', 'm.0772zp4', 'm.0b68zn5', 'm.0djz10s', 'm.0gvd5lx', 'm.0gwrkz0', 'm.0gwrkzm', 'm.0gx8qdk', 'm.0h7fzt3', 'm.0jw95q', 'm.0k490j', 'm.0ngj__g', 'm.0ngk01h', 'm.0wc86jj', 'm.0h0z90x'.",
+    "3": "Among movies with netflix_id > 70099113, those starring Taylor Lautner (by checking if his film IDs appear in the starring lists) are: 'The Twilight Saga: New Moon' (includes 'm.05tflhw'), 'Eclipse' (includes 'm.075wxc2'), 'The Twilight Saga: Breaking Dawn - Part 1' (includes 'm.0b68zn5'), 'Abduction' (includes 'm.0gvd5lx'), and possibly others if IDs match. 'Valentine's Day' includes 'm.0772zp4', so it also stars Taylor Lautner."
+}

@@ -1,0 +1,4 @@
+{
+    "1": "Cumecs measures volumetric flow rate, specifically cubic meters per second.",
+    "2": "There is no direct equivalent energy unit for cumecs, as energy units (like joules) measure energy, while cumecs measure flow rate; they are not directly convertible without additional parameters like pressure or head."
+}
